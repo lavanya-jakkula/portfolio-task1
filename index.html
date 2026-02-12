@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Lavanya</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Full Stack Web Developer</h2>
+    <p>I build responsive and dynamic websites using HTML, CSS, JS, PHP & MySQL.</p>
+    <button onclick="scrollToContact()">Hire Me</button>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate Full Stack Developer currently doing internship at ApexPlanet.
+        I love building modern and user-friendly web applications.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-box">
+        <div>HTML5</div>
+        <div>CSS3</div>
+        <div>JavaScript</div>
+        <div>PHP</div>
+        <div>MySQL</div>
+        <div>Bootstrap</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+        <h3>Voice Assistant</h3>
+        <p>AI based voice assistant using Python and Flask.</p>
+    </div>
+    <div class="project-card">
+        <h3>User Management System</h3>
+        <p>CRUD application with authentication using PHP & MySQL.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+        <p id="formMessage"></p>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Lavanya | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
